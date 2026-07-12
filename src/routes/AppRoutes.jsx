@@ -12,6 +12,8 @@ import Dashboard from "../pages/Dashboard";
 import Projects from "../pages/Projects";
 import ProjectDetails from "../pages/ProjectDetails";
 import ProjectMembers from "../pages/ProjectMembers";
+import AllMembers from "../pages/AllMembers";
+
 import Tasks from "../pages/Tasks";
 import TaskDetail from "../pages/TaskDetail";
 import Notes from "../pages/Notes";
@@ -33,9 +35,11 @@ export default function AppRoutes() {
       {/* Protected routes */}
       <Route element={<ProtectedRoute />}>
         <Route path="/dashboard" element={<Dashboard />} />
+        <Route path="/members" element={<AllMembers />} />
         <Route path="/projects" element={<Projects />} />
         <Route path="/projects/:projectId" element={<ProjectDetails />} />
         <Route path="/projects/:projectId/members" element={<ProjectMembers />} />
+
         <Route path="/projects/:projectId/tasks" element={<Tasks />} />
         <Route path="/projects/:projectId/tasks/:taskId" element={<TaskDetail />} />
         <Route path="/projects/:projectId/notes" element={<Notes />} />

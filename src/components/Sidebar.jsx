@@ -13,7 +13,9 @@ import {
 const baseLinks = [
   { to: "/dashboard", label: "Dashboard", icon: LayoutDashboard },
   { to: "/projects", label: "Projects", icon: FolderKanban },
+  { to: "/members", label: "Members", icon: Users },
 ];
+
 
 export default function Sidebar({ open, onClose }) {
   const { projectId } = useParams();

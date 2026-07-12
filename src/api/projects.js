@@ -20,3 +20,6 @@ export const updateProjectMemberRole = (projectId, userId, payload) =>
 
 export const removeProjectMember = (projectId, userId) =>
   api.delete(`/projects/${projectId}/members/${userId}`);
+
+export const getAllProjectMembers = () => api.get(`/projects/members`);
+
